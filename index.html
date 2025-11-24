@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yudish – Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#projects">Proyek</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#education">Pendidikan</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="fade-section full-screen">
+    <div class="center-content">
+      <h1>Yudish – Web Developer</h1>
+      <p>Saya seorang pengembang web dengan fokus pada desain responsif dan pengalaman pengguna.</p>
+      <a class="download-btn" href="asset/CV.pdf">Download CV</a>
+    </div>
+  </section>
+
+  <section id="about" class="fade-section full-screen">
+    <div class="about-container">
+      
+      <div class="about-photo">
+        <img src="asset/foto1.jpeg" alt="Foto Yudish">
+      </div>
+  
+      <div class="about-text">
+        <h2>Tentang Saya</h2>
+        <p>
+          Saya memiliki pengalaman dalam pengembangan web menggunakan HTML, CSS, dan PHP. Saya senang menciptakan website yang tidak hanya menarik secara visual, tetapi juga mudah digunakan dan cepat diakses di berbagai perangkat.
+        </p>
+      </div>
+  
+    </div>
+  </section>
+  
+
+  <section id="projects" class="fade-section full-screen">
+    <h2>Proyek Saya</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Website Bali Coffee Shop</h3>
+        <img src="asset/kopi.png" alt="Website Coffee Shop">
+      </div>
+      <div class="project-card">
+        <h3>Website Data Mahasiswa</h3>
+        <img src="asset/datamhs.png" alt="Website Data Mahasiswa">
+      </div>
+      <div class="project-card">
+        <h3>Sistem Informasi Pendaftaran Siswa Baru</h3>
+        <img src="asset/sipsb.png" alt="sipdsb">
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="fade-section full-screen">
+    <h2>Keahlian</h2>
+    <div class="skills-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>PHP</span>
+    </div>
+  </section>
+
+  <section id="education" class="fade-section full-screen">
+    <h2>Pendidikan & Sertifikasi</h2>
+
+    <div class="edu-card">
+      <h3>SMKN 1 MAS UBUD</h3>
+      <span>2020 – 2023</span>
+    </div>
+    <div class="edu-card">
+      <h3>ITB STIKOM Bali</h3>
+      <span>2023 – Sekarang</span>
+    </div>
+    <div class="edu-card cert">
+      <h3>Sertifikasi</h3>
+      <ul>
+        <li>DOT (Digital Online Training)</li>
+        <li>TOEFL – Skor 440</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-section full-screen">
+    <h2>Kontak</h2>
+    <p>Instagram: <a href="https://instagram.com/ini_akun.jpg" target="_blank">@ini_akun.jpg</a></p>
+    <p>Whatsapp: +6289 532 572 1634</p>
+    <p>Email: <a href="mailto:yudistiraputra438@gmail.com">yudistiraputra438@gmail.com</a></p>
+  </section>
+
+  <script>
+    const sections = document.querySelectorAll('.fade-section');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        } else {
+          entry.target.classList.remove('visible');
+        }
+      });
+    }, { threshold: 0.25 });
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
